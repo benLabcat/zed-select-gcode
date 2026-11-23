@@ -10,8 +10,6 @@
   name: (identifier) @function)
 (subroutine_call
   name: (identifier) @function)
-(subroutine_call
-  name: (identifier) @function)
 (comment_block) @comment
 (laser_macro) @string
 (label_definition) @constant
@@ -34,3 +32,13 @@
 (number) @number
 (comparison_operator) @operator
 (assignment) @operator
+(laserpara_begin) @keyword
+(laserpara_end) @keyword
+(shape_begin) @keyword
+(shape_end) @keyword
+(ramp_begin) @keyword
+(ramp_end) @keyword
+(burst_begin) @keyword
+(burst_end) @keyword
+(string_literal) @string
+(label_name) @constant
