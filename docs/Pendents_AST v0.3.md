@@ -446,6 +446,8 @@ block_end_marker
 - [X] Structured Feedrates
 - [X] Structured Subroutine Keywords
 
+Validated in Tree-sitter tests (36/36 PASS) and in Zed highlighting.
+
 ---
 
 ## Phase 2
