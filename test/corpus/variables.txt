@@ -1,0 +1,13 @@
+==================
+Variables
+==================
+
+P1 = V.A.ACT_POS.X
+
+---
+
+(source_file
+  (assignment_statement
+    (assignment
+      (parameter)
+      (variable))))

@@ -1,0 +1,10 @@
+==================
+Main Program
+==================
+
+%MAIN
+
+---
+
+(source_file
+  (main_program))

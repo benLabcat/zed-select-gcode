@@ -1,0 +1,25 @@
+==================
+Simple IF
+==================
+
+$IF V.E.CHANINDEX_AAXIS == 0
+
+---
+
+(source_file
+  (if_statement
+    (comparison_expression
+      (variable)
+      (comparison_operator)
+      (number))))
+
+==================
+ENDIF
+==================
+
+$ENDIF
+
+---
+
+(source_file
+  (endif_statement))

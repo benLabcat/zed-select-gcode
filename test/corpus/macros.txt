@@ -1,0 +1,12 @@
+==================
+Macros
+==================
+
+"LASERON"
+
+---
+
+(source_file
+  (macro_statement
+    (laser_macro
+      (string_literal))))
