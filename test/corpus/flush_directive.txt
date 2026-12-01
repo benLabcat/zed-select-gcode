@@ -8,4 +8,6 @@ FLUSH Directive
 
 (source_file
   (directive_statement
-    (flush_directive)))
+    (flush_directive
+      (directive_flush_keyword)
+      (directive_arguments))))

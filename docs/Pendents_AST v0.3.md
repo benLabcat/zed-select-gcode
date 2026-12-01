@@ -452,7 +452,7 @@ Validated in Tree-sitter tests (36/36 PASS) and in Zed highlighting.
 
 ## Phase 2
 
-- [ ] Inline Comments After Directives
+- [X] Inline Comments After Directives
 - [ ] Structured IF Statements
 - [ ] Structured WHILE Statements
 - [ ] Structured GOTO Statements

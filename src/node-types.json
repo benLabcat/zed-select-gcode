@@ -66,6 +66,25 @@
     }
   },
   {
+    "type": "call_directive",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "directive_arguments",
+          "named": true
+        },
+        {
+          "type": "directive_call_keyword",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
     "type": "comparison_expression",
     "named": true,
     "fields": {},
@@ -164,6 +183,25 @@
         },
         {
           "type": "number",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "flush_directive",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "directive_arguments",
+          "named": true
+        },
+        {
+          "type": "directive_flush_keyword",
           "named": true
         }
       ]
@@ -338,6 +376,25 @@
       "types": [
         {
           "type": "mcode",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "message_directive",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "directive_arguments",
+          "named": true
+        },
+        {
+          "type": "directive_message_keyword",
           "named": true
         }
       ]
@@ -654,10 +711,6 @@
     "named": true
   },
   {
-    "type": "call_directive",
-    "named": true
-  },
-  {
     "type": "call_keyword",
     "named": true
   },
@@ -667,6 +720,22 @@
   },
   {
     "type": "definition_keyword",
+    "named": true
+  },
+  {
+    "type": "directive_arguments",
+    "named": true
+  },
+  {
+    "type": "directive_call_keyword",
+    "named": true
+  },
+  {
+    "type": "directive_flush_keyword",
+    "named": true
+  },
+  {
+    "type": "directive_message_keyword",
     "named": true
   },
   {
@@ -687,10 +756,6 @@
   },
   {
     "type": "feedrate_keyword",
-    "named": true
-  },
-  {
-    "type": "flush_directive",
     "named": true
   },
   {
@@ -727,10 +792,6 @@
   },
   {
     "type": "mcode",
-    "named": true
-  },
-  {
-    "type": "message_directive",
     "named": true
   },
   {

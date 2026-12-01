@@ -8,4 +8,6 @@ CALL Directive
 
 (source_file
   (directive_statement
-    (call_directive)))
+    (call_directive
+      (directive_call_keyword)
+      (directive_arguments))))

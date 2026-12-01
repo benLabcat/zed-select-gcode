@@ -209,6 +209,21 @@ module.exports = grammar({
         /-?\d+(\.\d+)?/
       ),
 
+    directive_message_keyword: ($) =>
+      "#MSG",
+
+    directive_call_keyword: ($) =>
+      "#CALL",
+
+    directive_flush_keyword: ($) =>
+      "#FLUSH",
+
+    directive_arguments: ($) =>
+      token(
+        /[^;\r\n]+/
+      ),
+
+
     directive_statement: ($) =>
       choice(
         $.message_directive,
@@ -217,19 +232,38 @@ module.exports = grammar({
       ),
 
     message_directive: ($) =>
-      token(
-        /#MSG.*/
+      seq(
+        $.directive_message_keyword,
+        optional(
+          seq(
+            /\s+/,
+            $.directive_arguments
+          )
+        )
       ),
 
     call_directive: ($) =>
-      token(
-        /#CALL.*/
+      seq(
+        $.directive_call_keyword,
+        optional(
+          seq(
+            /\s+/,
+            $.directive_arguments
+          )
+        )
       ),
 
     flush_directive: ($) =>
-      token(
-        /#FLUSH.*/
+      seq(
+        $.directive_flush_keyword,
+        optional(
+          seq(
+            /\s+/,
+            $.directive_arguments
+          )
+        )
       ),
+
 
     laser_parameter_block: ($) =>
       seq(

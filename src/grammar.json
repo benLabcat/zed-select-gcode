@@ -460,6 +460,25 @@
         "value": "-?\\d+(\\.\\d+)?"
       }
     },
+    "directive_message_keyword": {
+      "type": "STRING",
+      "value": "#MSG"
+    },
+    "directive_call_keyword": {
+      "type": "STRING",
+      "value": "#CALL"
+    },
+    "directive_flush_keyword": {
+      "type": "STRING",
+      "value": "#FLUSH"
+    },
+    "directive_arguments": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PATTERN",
+        "value": "[^;\\r\\n]+"
+      }
+    },
     "directive_statement": {
       "type": "CHOICE",
       "members": [
@@ -478,25 +497,94 @@
       ]
     },
     "message_directive": {
-      "type": "TOKEN",
-      "content": {
-        "type": "PATTERN",
-        "value": "#MSG.*"
-      }
+      "type": "SEQ",
+      "members": [
+        {
+          "type": "SYMBOL",
+          "name": "directive_message_keyword"
+        },
+        {
+          "type": "CHOICE",
+          "members": [
+            {
+              "type": "SEQ",
+              "members": [
+                {
+                  "type": "PATTERN",
+                  "value": "\\s+"
+                },
+                {
+                  "type": "SYMBOL",
+                  "name": "directive_arguments"
+                }
+              ]
+            },
+            {
+              "type": "BLANK"
+            }
+          ]
+        }
+      ]
     },
     "call_directive": {
-      "type": "TOKEN",
-      "content": {
-        "type": "PATTERN",
-        "value": "#CALL.*"
-      }
+      "type": "SEQ",
+      "members": [
+        {
+          "type": "SYMBOL",
+          "name": "directive_call_keyword"
+        },
+        {
+          "type": "CHOICE",
+          "members": [
+            {
+              "type": "SEQ",
+              "members": [
+                {
+                  "type": "PATTERN",
+                  "value": "\\s+"
+                },
+                {
+                  "type": "SYMBOL",
+                  "name": "directive_arguments"
+                }
+              ]
+            },
+            {
+              "type": "BLANK"
+            }
+          ]
+        }
+      ]
     },
     "flush_directive": {
-      "type": "TOKEN",
-      "content": {
-        "type": "PATTERN",
-        "value": "#FLUSH.*"
-      }
+      "type": "SEQ",
+      "members": [
+        {
+          "type": "SYMBOL",
+          "name": "directive_flush_keyword"
+        },
+        {
+          "type": "CHOICE",
+          "members": [
+            {
+              "type": "SEQ",
+              "members": [
+                {
+                  "type": "PATTERN",
+                  "value": "\\s+"
+                },
+                {
+                  "type": "SYMBOL",
+                  "name": "directive_arguments"
+                }
+              ]
+            },
+            {
+              "type": "BLANK"
+            }
+          ]
+        }
+      ]
     },
     "laser_parameter_block": {
       "type": "SEQ",

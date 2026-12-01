@@ -8,4 +8,6 @@ Directives
 
 (source_file
   (directive_statement
-    (message_directive)))
+    (message_directive
+      (directive_message_keyword)
+      (directive_arguments))))
