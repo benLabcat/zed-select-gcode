@@ -34,11 +34,13 @@
 
 ; Directives
 
-(directive_statement) @function
+(directive_message_keyword) @keyword
+(directive_call_keyword) @keyword
+(directive_flush_keyword) @keyword
 
-(message_directive) @function
-(call_directive) @function
-(flush_directive) @function
+(directive_arguments) @string
+
+
 
 ; Motion and machine codes
 

@@ -16,8 +16,9 @@ capabilities = []
 [lib]
 
 [grammars.select_gcode]
-repository = "https://github.com/benLabcat/tree-sitter-select-gcode"
+repository = "file:///C:/Users/montoliur/OneDrive - Bystronic Laser AG/Dokumente/repos/zed-select-gcode"
 rev = "main"
+
 
 [language_servers]
 
