@@ -259,7 +259,8 @@ module.exports = grammar({
         optional(
           seq(
             /\s+/,
-            $.directive_arguments
+            optional(
+              $.directive_arguments)
           )
         )
       ),

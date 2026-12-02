@@ -574,8 +574,16 @@
                   "value": "\\s+"
                 },
                 {
-                  "type": "SYMBOL",
-                  "name": "directive_arguments"
+                  "type": "CHOICE",
+                  "members": [
+                    {
+                      "type": "SYMBOL",
+                      "name": "directive_arguments"
+                    },
+                    {
+                      "type": "BLANK"
+                    }
+                  ]
                 }
               ]
             },
