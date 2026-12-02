@@ -38,3 +38,52 @@ $ENDIF
 (source_file
   (endif_statement
     (endif_keyword)))
+
+
+==================
+IF variable vs parameter
+==================
+
+$IF V.E.CHAININDEX_AAXIS == P1
+
+---
+
+(source_file
+  (if_statement
+    (if_keyword)
+    (comparison_expression
+      (variable)
+      (comparison_operator)
+      (parameter))))
+
+==================
+IF parameter vs parameter
+==================
+
+$IF P1 == P2
+
+---
+
+(source_file
+  (if_statement
+    (if_keyword)
+    (comparison_expression
+      (parameter)
+      (comparison_operator)
+      (parameter))))
+
+==================
+IF parameter vs variable
+==================
+
+$IF P1 == V.E.CHAININDEX_AAXIS
+
+---
+
+(source_file
+  (if_statement
+    (if_keyword)
+    (comparison_expression
+      (parameter)
+      (comparison_operator)
+      (variable))))

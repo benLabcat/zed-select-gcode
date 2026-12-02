@@ -101,6 +101,10 @@
           "named": true
         },
         {
+          "type": "parameter",
+          "named": true
+        },
+        {
           "type": "variable",
           "named": true
         }
@@ -194,6 +198,21 @@
       "types": [
         {
           "type": "endif_keyword",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "endwhile_statement",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "endwhile_keyword",
           "named": true
         }
       ]
@@ -657,6 +676,25 @@
     }
   },
   {
+    "type": "while_statement",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "comparison_expression",
+          "named": true
+        },
+        {
+          "type": "while_keyword",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
     "type": "!=",
     "named": false
   },
@@ -781,7 +819,7 @@
     "named": true
   },
   {
-    "type": "endwhile_statement",
+    "type": "endwhile_keyword",
     "named": true
   },
   {
@@ -865,7 +903,7 @@
     "named": true
   },
   {
-    "type": "while_statement",
+    "type": "while_keyword",
     "named": true
   }
 ]

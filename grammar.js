@@ -120,14 +120,20 @@ module.exports = grammar({
     endif_statement: ($) =>
       $.endif_keyword,
 
+    while_keyword: ($) =>
+      "$WHILE",
+
+    endwhile_keyword: ($) =>
+      "$ENDWHILE",
 
     while_statement: ($) =>
-      token(
-        /\$WHILE.*/
+      seq(
+        $.while_keyword,
+        $.comparison_expression
       ),
 
     endwhile_statement: ($) =>
-      "$ENDWHILE",
+      $.endwhile_keyword,
 
 
     gcode: ($) =>
@@ -330,9 +336,16 @@ module.exports = grammar({
 
     comparison_expression: ($) =>
       seq(
-        $.variable,
+        choice(
+          $.variable,
+          $.parameter
+        ),
         $.comparison_operator,
-        $.number
+        choice(
+        $.number,
+        $.variable,
+        $.parameter
+        )
       ),
 
     comparison_operator: ($) =>

@@ -259,16 +259,30 @@
       "type": "SYMBOL",
       "name": "endif_keyword"
     },
-    "while_statement": {
-      "type": "TOKEN",
-      "content": {
-        "type": "PATTERN",
-        "value": "\\$WHILE.*"
-      }
+    "while_keyword": {
+      "type": "STRING",
+      "value": "$WHILE"
     },
-    "endwhile_statement": {
+    "endwhile_keyword": {
       "type": "STRING",
       "value": "$ENDWHILE"
+    },
+    "while_statement": {
+      "type": "SEQ",
+      "members": [
+        {
+          "type": "SYMBOL",
+          "name": "while_keyword"
+        },
+        {
+          "type": "SYMBOL",
+          "name": "comparison_expression"
+        }
+      ]
+    },
+    "endwhile_statement": {
+      "type": "SYMBOL",
+      "name": "endwhile_keyword"
     },
     "gcode": {
       "type": "TOKEN",
@@ -722,16 +736,38 @@
       "type": "SEQ",
       "members": [
         {
-          "type": "SYMBOL",
-          "name": "variable"
+          "type": "CHOICE",
+          "members": [
+            {
+              "type": "SYMBOL",
+              "name": "variable"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "parameter"
+            }
+          ]
         },
         {
           "type": "SYMBOL",
           "name": "comparison_operator"
         },
         {
-          "type": "SYMBOL",
-          "name": "number"
+          "type": "CHOICE",
+          "members": [
+            {
+              "type": "SYMBOL",
+              "name": "number"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "variable"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "parameter"
+            }
+          ]
         }
       ]
     },

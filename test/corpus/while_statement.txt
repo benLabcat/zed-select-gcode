@@ -7,4 +7,40 @@ $WHILE P1 == 0
 ---
 
 (source_file
-  (while_statement))
+  (while_statement
+    (while_keyword)
+    (comparison_expression
+      (parameter)
+      (comparison_operator)
+      (number))))
+
+
+
+==================
+ENDWHILE
+==================
+
+$ENDWHILE
+
+---
+
+(source_file
+  (endwhile_statement
+    (endwhile_keyword)))
+
+
+==================
+WHILE parameter vs parameter
+==================
+
+$WHILE P1 == P2
+
+---
+
+(source_file
+  (while_statement
+    (while_keyword)
+    (comparison_expression
+      (parameter)
+      (comparison_operator)
+      (parameter))))
