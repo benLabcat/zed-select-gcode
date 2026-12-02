@@ -24,7 +24,7 @@
 (while_statement) @keyword
 (endwhile_statement) @keyword
 
-(goto_statement) @keyword
+(goto_keyword) @keyword
 
 ; Labels
 

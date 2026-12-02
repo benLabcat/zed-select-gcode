@@ -355,9 +355,12 @@ module.exports = grammar({
         "]"
       ),
 
+    goto_keyword: ($) =>
+      "$GOTO",
+
     goto_statement: ($) =>
       seq(
-        "$GOTO",
+        $.goto_keyword,
         $.label_reference
       ),
 

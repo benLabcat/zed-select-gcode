@@ -793,12 +793,16 @@
         }
       ]
     },
+    "goto_keyword": {
+      "type": "STRING",
+      "value": "$GOTO"
+    },
     "goto_statement": {
       "type": "SEQ",
       "members": [
         {
-          "type": "STRING",
-          "value": "$GOTO"
+          "type": "SYMBOL",
+          "name": "goto_keyword"
         },
         {
           "type": "SYMBOL",

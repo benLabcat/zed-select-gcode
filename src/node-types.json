@@ -254,9 +254,13 @@
     "named": true,
     "fields": {},
     "children": {
-      "multiple": false,
+      "multiple": true,
       "required": true,
       "types": [
+        {
+          "type": "goto_keyword",
+          "named": true
+        },
         {
           "type": "label_reference",
           "named": true
@@ -623,10 +627,6 @@
     "named": false
   },
   {
-    "type": "$GOTO",
-    "named": false
-  },
-  {
     "type": "$IF",
     "named": false
   },
@@ -764,6 +764,10 @@
   },
   {
     "type": "gcode",
+    "named": true
+  },
+  {
+    "type": "goto_keyword",
     "named": true
   },
   {

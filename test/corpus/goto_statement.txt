@@ -8,5 +8,6 @@ $GOTO [END]
 
 (source_file
   (goto_statement
+    (goto_keyword)
     (label_reference
       (label_name))))
