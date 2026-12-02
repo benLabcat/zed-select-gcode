@@ -14,22 +14,17 @@
 
 ; Flow control
 (for_keyword) @keyword
-(for_statement) @keyword
 (endfor_keyword) @keyword
 
 (if_keyword) @keyword
 (else_keyword) @keyword
 (endif_keyword) @keyword
 
-(if_statement) @keyword
-(else_statement) @keyword
-(endif_statement) @keyword
-
-(while_statement) @keyword
-(endwhile_statement) @keyword
+(while_keyword) @keyword
+(endwhile_keyword) @keyword
 
 (goto_keyword) @keyword
-(goto_statement) @keyword
+
 ; Labels
 
 (label_definition) @constant

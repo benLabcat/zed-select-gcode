@@ -251,7 +251,7 @@ module.exports = grammar({
         $.directive_message_keyword,
         optional(
           seq(
-            /\s+/,
+            /[ \t]+/,
             $.directive_arguments
           )
         )
@@ -262,7 +262,7 @@ module.exports = grammar({
         $.directive_call_keyword,
         optional(
           seq(
-            /\s+/,
+            /[ \t]+/,
             $.directive_arguments
           )
         )
@@ -273,7 +273,7 @@ module.exports = grammar({
         $.directive_flush_keyword,
         optional(
           seq(
-            /\s+/,
+            /[ \t]+/,
             optional(
               $.directive_arguments)
           )

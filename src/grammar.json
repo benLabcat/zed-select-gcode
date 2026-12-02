@@ -537,7 +537,7 @@
               "members": [
                 {
                   "type": "PATTERN",
-                  "value": "\\s+"
+                  "value": "[ \\t]+"
                 },
                 {
                   "type": "SYMBOL",
@@ -567,7 +567,7 @@
               "members": [
                 {
                   "type": "PATTERN",
-                  "value": "\\s+"
+                  "value": "[ \\t]+"
                 },
                 {
                   "type": "SYMBOL",
@@ -597,7 +597,7 @@
               "members": [
                 {
                   "type": "PATTERN",
-                  "value": "\\s+"
+                  "value": "[ \\t]+"
                 },
                 {
                   "type": "CHOICE",

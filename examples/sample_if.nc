@@ -1,5 +1,5 @@
-$IF V.E.VALUE == 5
-$ELSE
+$IF V.E.VALUE == 10
+$ELSE V.E.VALUE > 8
 $ENDIF
 
 #CALL AX[A,5,0]
@@ -8,7 +8,11 @@ $GOTO [END]
 
 [END]
 
+#FLUSH
+
 #MSG TEST ;Comment
+
+
 
 G01 X100 Y50 Z-2.5 F4200
 
