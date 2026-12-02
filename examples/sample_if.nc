@@ -1,4 +1,4 @@
-$IF V.E.VALUE == 0
+$IF V.E.VALUE == 5
 $ELSE
 $ENDIF
 
