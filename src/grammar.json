@@ -226,12 +226,24 @@
       "type": "SYMBOL",
       "name": "endfor_keyword"
     },
+    "if_keyword": {
+      "type": "STRING",
+      "value": "$IF"
+    },
+    "else_keyword": {
+      "type": "STRING",
+      "value": "$ELSE"
+    },
+    "endif_keyword": {
+      "type": "STRING",
+      "value": "$ENDIF"
+    },
     "if_statement": {
       "type": "SEQ",
       "members": [
         {
-          "type": "STRING",
-          "value": "$IF"
+          "type": "SYMBOL",
+          "name": "if_keyword"
         },
         {
           "type": "SYMBOL",
@@ -239,13 +251,13 @@
         }
       ]
     },
-    "endif_statement": {
-      "type": "STRING",
-      "value": "$ENDIF"
-    },
     "else_statement": {
-      "type": "STRING",
-      "value": "$ELSE"
+      "type": "SYMBOL",
+      "name": "else_keyword"
+    },
+    "endif_statement": {
+      "type": "SYMBOL",
+      "name": "endif_keyword"
     },
     "while_statement": {
       "type": "TOKEN",

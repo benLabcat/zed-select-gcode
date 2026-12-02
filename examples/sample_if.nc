@@ -1,4 +1,6 @@
 $IF V.E.VALUE == 0
+$ELSE
+$ENDIF
 
 #CALL AX[A,5,0]
 

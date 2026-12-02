@@ -99,18 +99,27 @@ module.exports = grammar({
     endfor_statement: ($) =>
       $.endfor_keyword,
 
+    if_keyword: ($) =>
+      "$IF",
+
+    else_keyword: ($) =>
+      "$ELSE",
+
+    endif_keyword: ($) =>
+      "$ENDIF",
+
     if_statement: ($) =>
       seq(
-        "$IF",
+        $.if_keyword,
         $.comparison_expression
       ),
 
-    endif_statement: ($) =>
-      "$ENDIF",
-
-
     else_statement: ($) =>
-      "$ELSE",
+      $.else_keyword,
+
+    endif_statement: ($) =>
+      $.endif_keyword,
+
 
     while_statement: ($) =>
       token(

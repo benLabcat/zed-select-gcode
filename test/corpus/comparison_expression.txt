@@ -8,7 +8,8 @@ $IF V.E.CHANINDEX_AAXIS == 0
 
 (source_file
   (if_statement
-    (comparison_expression
-      (variable)
-      (comparison_operator)
-      (number))))
+    (if_keyword)
+        (comparison_expression
+          (variable)
+          (comparison_operator)
+          (number))))
