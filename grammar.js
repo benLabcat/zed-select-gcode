@@ -159,6 +159,22 @@ module.exports = grammar({
     parameter: ($) =>
       token(/P\d+/),
 
+
+    arithmetic_expression: ($) =>
+      seq(
+        choice(
+          $.parameter,
+          $.variable,
+          $.number
+        ),
+        $.arithmetic_operator,
+        choice(
+          $.parameter,
+          $.variable,
+          $.number
+        )
+      ),
+
     variable: ($) =>
       token(
         /V(\.[A-Z0-9_]+)+(\[\d+\])?/
@@ -337,16 +353,22 @@ module.exports = grammar({
     comparison_expression: ($) =>
       seq(
         choice(
+          $.parameter,
           $.variable,
-          $.parameter
+          $.number,
+          $.arithmetic_expression
         ),
         $.comparison_operator,
         choice(
-        $.number,
-        $.variable,
-        $.parameter
+          $.parameter,
+          $.variable,
+          $.number,
+          $.arithmetic_expression
         )
       ),
+
+
+
 
     comparison_operator: ($) =>
       choice(
@@ -356,6 +378,14 @@ module.exports = grammar({
         "<",
         ">=",
         "<="
+      ),
+
+    arithmetic_operator: ($) =>
+      choice(
+        "+",
+        "-",
+        "*",
+        "/"
       ),
 
     label_definition: ($) =>

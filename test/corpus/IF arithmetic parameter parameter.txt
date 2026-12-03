@@ -1,0 +1,18 @@
+==================
+IF arithmetic parameter parameter
+==================
+
+$IF P1*P2 < 100
+
+---
+
+(source_file
+  (if_statement
+    (if_keyword)
+    (comparison_expression
+      (arithmetic_expression
+        (parameter)
+        (arithmetic_operator)
+        (parameter))
+      (comparison_operator)
+      (number))))

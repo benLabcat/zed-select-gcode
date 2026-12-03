@@ -62,6 +62,7 @@
 
 (assignment) @operator
 (comparison_operator) @operator
+(arithmetic_operator) @operator
 
 ; Process blocks
 

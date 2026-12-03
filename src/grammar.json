@@ -344,6 +344,49 @@
         "value": "P\\d+"
       }
     },
+    "arithmetic_expression": {
+      "type": "SEQ",
+      "members": [
+        {
+          "type": "CHOICE",
+          "members": [
+            {
+              "type": "SYMBOL",
+              "name": "parameter"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "variable"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "number"
+            }
+          ]
+        },
+        {
+          "type": "SYMBOL",
+          "name": "arithmetic_operator"
+        },
+        {
+          "type": "CHOICE",
+          "members": [
+            {
+              "type": "SYMBOL",
+              "name": "parameter"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "variable"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "number"
+            }
+          ]
+        }
+      ]
+    },
     "variable": {
       "type": "TOKEN",
       "content": {
@@ -740,11 +783,19 @@
           "members": [
             {
               "type": "SYMBOL",
+              "name": "parameter"
+            },
+            {
+              "type": "SYMBOL",
               "name": "variable"
             },
             {
               "type": "SYMBOL",
-              "name": "parameter"
+              "name": "number"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "arithmetic_expression"
             }
           ]
         },
@@ -757,7 +808,7 @@
           "members": [
             {
               "type": "SYMBOL",
-              "name": "number"
+              "name": "parameter"
             },
             {
               "type": "SYMBOL",
@@ -765,7 +816,11 @@
             },
             {
               "type": "SYMBOL",
-              "name": "parameter"
+              "name": "number"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "arithmetic_expression"
             }
           ]
         }
@@ -797,6 +852,27 @@
         {
           "type": "STRING",
           "value": "<="
+        }
+      ]
+    },
+    "arithmetic_operator": {
+      "type": "CHOICE",
+      "members": [
+        {
+          "type": "STRING",
+          "value": "+"
+        },
+        {
+          "type": "STRING",
+          "value": "-"
+        },
+        {
+          "type": "STRING",
+          "value": "*"
+        },
+        {
+          "type": "STRING",
+          "value": "/"
         }
       ]
     },

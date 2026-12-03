@@ -1,0 +1,18 @@
+==================
+IF arithmetic parameter number
+==================
+
+$IF P1+1 > P2
+
+---
+
+(source_file
+  (if_statement
+    (if_keyword)
+    (comparison_expression
+      (arithmetic_expression
+        (parameter)
+        (arithmetic_operator)
+        (number))
+      (comparison_operator)
+      (parameter))))
