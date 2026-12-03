@@ -35,3 +35,19 @@ For grammar changes:
    Developer: Rebuild Dev Extension
 
 Note: Zed's local file:// grammar checkout follows Git commits, not the working tree.
+
+
+### Known limitation
+
+Trailing whitespace after `#FLUSH` without arguments or comments may
+cause the following directive to be parsed as directive arguments.
+
+Example:
+
+#FLUSH
+
+#MSG TEST
+
+Workaround: avoid trailing whitespace after `#FLUSH`.
+
+Priority: low.

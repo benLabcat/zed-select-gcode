@@ -2,7 +2,7 @@ $IF V.E.VALUE == 10
 $ELSE V.E.VALUE > 8
 $ENDIF
 
-#CALL AX[A,5,0]
+#CALL  AX[A,5,0]
 
 $GOTO [END]
 
