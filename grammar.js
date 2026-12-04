@@ -198,7 +198,10 @@ module.exports = grammar({
     coordinate: ($) =>
       seq(
         $.axis,
-        $.number
+        choice(
+          $.number,
+          $.parameter
+        )
       ),
 
     feedrate_keyword: ($) =>

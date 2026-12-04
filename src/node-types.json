@@ -179,6 +179,10 @@
         {
           "type": "number",
           "named": true
+        },
+        {
+          "type": "parameter",
+          "named": true
         }
       ]
     }
