@@ -356,6 +356,7 @@ module.exports = grammar({
           $.parameter,
           $.variable,
           $.number,
+          $.boolean_literal,
           $.arithmetic_expression
         ),
         $.comparison_operator,
@@ -363,6 +364,7 @@ module.exports = grammar({
           $.parameter,
           $.variable,
           $.number,
+          $.boolean_literal,
           $.arithmetic_expression
         )
       ),
@@ -421,6 +423,18 @@ module.exports = grammar({
         /#COMMENT BEGIN[\s\S]*?#COMMENT END/
       ),
 
+    boolean_literal: ($) =>
+      token(
+        prec(
+          10,
+          choice(
+            "TRUE",
+            "true",
+            "FALSE",
+            "false"
+          )
+        )
+      ),
 
     line_comment: ($) =>
       token(

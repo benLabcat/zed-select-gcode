@@ -795,6 +795,10 @@
             },
             {
               "type": "SYMBOL",
+              "name": "boolean_literal"
+            },
+            {
+              "type": "SYMBOL",
               "name": "arithmetic_expression"
             }
           ]
@@ -817,6 +821,10 @@
             {
               "type": "SYMBOL",
               "name": "number"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "boolean_literal"
             },
             {
               "type": "SYMBOL",
@@ -939,6 +947,34 @@
       "content": {
         "type": "PATTERN",
         "value": "#COMMENT BEGIN[\\s\\S]*?#COMMENT END"
+      }
+    },
+    "boolean_literal": {
+      "type": "TOKEN",
+      "content": {
+        "type": "PREC",
+        "value": 10,
+        "content": {
+          "type": "CHOICE",
+          "members": [
+            {
+              "type": "STRING",
+              "value": "TRUE"
+            },
+            {
+              "type": "STRING",
+              "value": "true"
+            },
+            {
+              "type": "STRING",
+              "value": "FALSE"
+            },
+            {
+              "type": "STRING",
+              "value": "false"
+            }
+          ]
+        }
       }
     },
     "line_comment": {

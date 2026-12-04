@@ -129,6 +129,10 @@
           "named": true
         },
         {
+          "type": "boolean_literal",
+          "named": true
+        },
+        {
           "type": "comparison_operator",
           "named": true
         },
@@ -821,6 +825,10 @@
   {
     "type": "]",
     "named": false
+  },
+  {
+    "type": "boolean_literal",
+    "named": true
   },
   {
     "type": "burst_begin",

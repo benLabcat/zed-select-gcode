@@ -1,0 +1,15 @@
+==================
+WHILE Boolean Literals
+==================
+
+$WHILE TRUE == FALSE
+
+---
+
+(source_file
+  (while_statement
+    (while_keyword)
+    (comparison_expression
+      (boolean_literal)
+      (comparison_operator)
+      (boolean_literal))))

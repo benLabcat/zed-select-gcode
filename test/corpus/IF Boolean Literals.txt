@@ -1,0 +1,15 @@
+==================
+IF Boolean Literals
+==================
+
+$IF TRUE == FALSE
+
+---
+
+(source_file
+  (if_statement
+    (if_keyword)
+    (comparison_expression
+      (boolean_literal)
+      (comparison_operator)
+      (boolean_literal))))
