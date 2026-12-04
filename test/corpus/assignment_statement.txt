@@ -26,3 +26,39 @@ V.E.FOCUS = 0.45
     (assignment
       (variable)
       (number))))
+
+
+==================
+Assignment Arithmetic
+==================
+
+P3 = 0 - V.A.ACT_POS.X
+
+---
+
+(source_file
+  (assignment_statement
+    (assignment
+      (parameter)
+      (arithmetic_expression
+        (number)
+        (arithmetic_operator)
+        (variable)))))
+
+
+==================
+Assignment Arithmetic Parameters
+==================
+
+P3 = P1 + P2
+
+---
+
+(source_file
+  (assignment_statement
+    (assignment
+      (parameter)
+      (arithmetic_expression
+        (parameter)
+        (arithmetic_operator)
+        (parameter)))))

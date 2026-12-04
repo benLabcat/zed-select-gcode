@@ -150,9 +150,11 @@ module.exports = grammar({
         ),
         "=",
         choice(
-          $.parameter,
+          $.number,
           $.variable,
-          $.number
+          $.parameter,
+          $.boolean_literal,
+          $.arithmetic_expression
         )
       ),
 

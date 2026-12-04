@@ -323,7 +323,7 @@
           "members": [
             {
               "type": "SYMBOL",
-              "name": "parameter"
+              "name": "number"
             },
             {
               "type": "SYMBOL",
@@ -331,7 +331,15 @@
             },
             {
               "type": "SYMBOL",
-              "name": "number"
+              "name": "parameter"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "boolean_literal"
+            },
+            {
+              "type": "SYMBOL",
+              "name": "arithmetic_expression"
             }
           ]
         }

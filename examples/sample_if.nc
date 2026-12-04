@@ -27,3 +27,6 @@ $IF P1*P2 < 100
 $WHILE P1+3 <= P8
 
 $WHILE TRUE == FALSE
+
+P3 = 0 - V.A.ACT_POS.X
+P4 = 0 - V.A.ACT_POS.Y
