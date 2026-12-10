@@ -46,7 +46,7 @@ Provides:
 
 Examples:
 
-```select
+```Select GCode
 $IF V.E.VALUE == 0
 
 $WHILE P1 == 0
@@ -73,7 +73,7 @@ Provides:
 
 Examples:
 
-```select
+```Select GCode
 "LASERON"
 
 "GASON"500
@@ -109,7 +109,7 @@ A Select program is represented as a sequence of statements and blocks.
 
 Example:
 
-```select
+```Select GCode
 %MAIN
 ```
 
@@ -131,7 +131,7 @@ Implemented
 
 Example:
 
-```select
+```Select GCode
 %L EQUIPNO
 ```
 
@@ -154,7 +154,7 @@ Implemented
 
 Example:
 
-```select
+```Select GCode
 LL EQUIPNO
 ```
 
@@ -177,7 +177,7 @@ Implemented
 
 Example:
 
-```select
+```Select GCode
 #MSG TEST
 ```
 
@@ -200,7 +200,7 @@ Implemented
 
 Example:
 
-```select
+```Select GCode
 P1 = V.A.ACT_POS.X
 ```
 
@@ -217,7 +217,7 @@ AST:
 
 Example:
 
-```select
+```Select GCode
 V.E.FOCUS = 0.45
 ```
 
@@ -242,7 +242,7 @@ Implemented
 
 Example:
 
-```select
+```Select GCode
 "LASERON"
 ```
 
@@ -257,7 +257,7 @@ AST:
 
 Example:
 
-```select
+```Select GCode
 "GASON"500
 ```
 
@@ -282,7 +282,7 @@ Implemented
 
 Example:
 
-```select
+```Select GCode
 M30
 ```
 
@@ -307,7 +307,7 @@ Implemented
 
 Example:
 
-```select
+```Select GCode
 $FOR P1=1,3,1
 ```
 
@@ -329,7 +329,7 @@ Implemented
 
 Example:
 
-```select
+```Select GCode
 $IF V.E.CHANINDEX_AAXIS == 0
 ```
 
@@ -351,7 +351,7 @@ Implemented
 
 Example:
 
-```select
+```Select GCode
 $ELSE
 ```
 
@@ -373,7 +373,7 @@ Implemented
 
 Example:
 
-```select
+```Select GCode
 $ENDIF
 ```
 
@@ -395,7 +395,7 @@ Implemented
 
 Example:
 
-```select
+```Select GCode
 $WHILE P1 == 0
 ```
 
@@ -417,7 +417,7 @@ Implemented
 
 Example:
 
-```select
+```Select GCode
 $ENDWHILE
 ```
 
@@ -441,7 +441,7 @@ Implemented
 
 Example:
 
-```select
+```Select GCode
 "LASERPARA_BEGIN"
 V.E.PWR_VOLTAGE = 0.5
 V.E.FOCUS = 0.45
@@ -470,7 +470,7 @@ Implemented
 
 Example:
 
-```select
+```Select GCode
 "SHAPE_BEGIN"
 V.E.SHAPE_T[0] = 0
 V.E.SHAPE_A[0] = 100
@@ -499,7 +499,7 @@ Implemented
 
 Example:
 
-```select
+```Select GCode
 "RAMP_BEGIN"
 V.E.STARTRAMP_PULSES = 10
 V.E.STARTRAMP_ENERGY = 20
@@ -528,7 +528,7 @@ Implemented
 
 Example:
 
-```select
+```Select GCode
 "BURST_BEGIN"
 V.E.BURSTON = 0
 V.E.BURSTPULSES = 0
@@ -559,7 +559,7 @@ Implemented
 
 Example:
 
-```select
+```Select GCode
 #COMMENT BEGIN
 Example text
 #COMMENT END
@@ -594,7 +594,7 @@ variable
 
 Examples:
 
-```select
+```Select GCode
 P1
 
 V.A.ACT_POS.X
@@ -621,7 +621,7 @@ string_literal
 
 Examples:
 
-```select
+```Select GCode
 0.45
 
 100
@@ -647,7 +647,7 @@ feedrate
 
 Examples:
 
-```select
+```Select GCode
 G01
 
 X100
@@ -685,7 +685,7 @@ Future implementation should support:
 
 Examples:
 
-```select
+```Select GCode
 P1 = P2 + 10
 
 P1 = P2 - P3
@@ -711,7 +711,7 @@ Candidate node:
 
 Examples:
 
-```select
+```Select GCode
 P1 == P2
 
 P1 != P2
@@ -733,7 +733,7 @@ Candidate node:
 
 Examples:
 
-```select
+```Select GCode
 P1 AND P2
 
 P1 OR P2
@@ -816,7 +816,7 @@ Future implementation:
 
 Example:
 
-```select
+```Select GCode
 G01 X100 Y50 F4200
 ```
 
@@ -824,7 +824,7 @@ G01 X100 Y50 F4200
 
 Arc motion:
 
-```select
+```Select GCode
 G17 G02 X0 Y0 I4 J0 F4200
 ```
 

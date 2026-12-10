@@ -40,7 +40,7 @@ main_program
 
 Example:
 
-```select
+```Select GCode
 %MAIN
 ```
 
@@ -54,7 +54,7 @@ subroutine_definition
 
 Example:
 
-```select
+```Select GCode
 %L EQUIPNO
 ```
 
@@ -68,7 +68,7 @@ subroutine_call
 
 Example:
 
-```select
+```Select GCode
 LL EQUIPNO
 ```
 
@@ -85,7 +85,7 @@ assignment_statement
 
 Examples:
 
-```select
+```Select GCode
 P1 = V.A.ACT_POS.X
 
 V.E.FOCUS = 0.45
@@ -102,7 +102,7 @@ macro_statement
 
 Examples:
 
-```select
+```Select GCode
 "LASERON"
 
 "LASEROFF"
@@ -123,7 +123,7 @@ mcode_statement
 
 Examples:
 
-```select
+```Select GCode
 M29
 
 M30
@@ -142,7 +142,7 @@ directive_statement
 
 Examples:
 
-```select
+```Select GCode
 #MSG PLC ["Text"]
 
 #CALL AX[A, 5, 0]
@@ -162,7 +162,7 @@ for_statement
 
 Example:
 
-```select
+```Select GCode
 $FOR P1=1,3,1
 ```
 
@@ -177,7 +177,7 @@ if_statement
 
 Example:
 
-```select
+```Select GCode
 $IF V.E.CHANINDEX_AAXIS == 0
 ```
 
@@ -191,7 +191,7 @@ else_statement
 
 Example:
 
-```select
+```Select GCode
 $ELSE
 ```
 
@@ -205,7 +205,7 @@ endif_statement
 
 Example:
 
-```select
+```Select GCode
 $ENDIF
 ```
 
@@ -219,7 +219,7 @@ while_statement
 
 Example:
 
-```select
+```Select GCode
 $WHILE P1 == 0
 ```
 
@@ -233,7 +233,7 @@ endwhile_statement
 
 Example:
 
-```select
+```Select GCode
 $ENDWHILE
 ```
 
@@ -252,7 +252,7 @@ laser_parameter_block
 
 Examples:
 
-```select
+```Select GCode
 "LASERPARA_BEGIN"
 V.E.PWR_VOLTAGE = 0.5
 V.E.FOCUS = 0.45
@@ -272,7 +272,7 @@ shape_block
 
 Examples:
 
-```select
+```Select GCode
 "SHAPE_BEGIN"
 V.E.SHAPE_T[0] = 0
 V.E.SHAPE_A[0] = 100
@@ -292,7 +292,7 @@ ramp_block
 
 Examples:
 
-```select
+```Select GCode
 "RAMP_BEGIN"
 V.E.STARTRAMP_PULSES = 10
 V.E.STARTRAMP_ENERGY = 20
@@ -312,7 +312,7 @@ burst_block
 
 Examples:
 
-```select
+```Select GCode
 "BURST_BEGIN"
 V.E.BURSTON = 0
 V.E.BURSTPULSES = 0
@@ -331,7 +331,7 @@ comment_block
 
 Example:
 
-```select
+```Select GCode
 #COMMENT BEGIN
 ...
 #COMMENT END
@@ -351,7 +351,7 @@ line_comment
 
 Example:
 
-```select
+```Select GCode
 ; Rapid traverse
 ```
 
@@ -379,7 +379,7 @@ comparison_expression
 
 Example:
 
-```select
+```Select GCode
 $IF V.E.CHANINDEX_AAXIS == 0
 ```
 
@@ -400,7 +400,7 @@ Implemented:
 
 Examples:
 
-```select
+```Select GCode
 P1 == P2
 
 P1 != P2
@@ -427,7 +427,7 @@ variable
 
 Examples:
 
-```select
+```Select GCode
 P1
 
 P2
@@ -451,7 +451,7 @@ feedrate
 
 Examples:
 
-```select
+```Select GCode
 G01
 
 X100
@@ -482,7 +482,7 @@ string_literal
 
 Examples:
 
-```select
+```Select GCode
 0
 
 10
@@ -589,7 +589,7 @@ positioning_statement
 
 Examples:
 
-```select
+```Select GCode
 G01 X100 Y50 F4200
 
 G17 G02 X0 Y0 I4 J0 F4200

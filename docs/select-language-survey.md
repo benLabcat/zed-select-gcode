@@ -10,7 +10,7 @@ Documenting the observed syntax and language constructs found in real-world Byst
 
 Entry point of the program.
 
-```select
+```Select GCode
 %MAIN
 ```
 
@@ -20,7 +20,7 @@ Entry point of the program.
 
 Defines a local callable subroutine.
 
-```select
+```Select GCode
 %L EQUIPNO
 
 %L CHAR_0
@@ -34,7 +34,7 @@ Defines a local callable subroutine.
 
 Calls a locally defined subroutine.
 
-```select
+```Select GCode
 LL EQUIPNO
 
 LL CHAR_0
@@ -48,7 +48,7 @@ LL KREISE
 
 Ends the main program.
 
-```select
+```Select GCode
 M30
 ```
 
@@ -58,7 +58,7 @@ M30
 
 Ends a local subroutine.
 
-```select
+```Select GCode
 M29
 ```
 
@@ -70,7 +70,7 @@ M29
 
 Everything after a semicolon until end-of-line.
 
-```select
+```Select GCode
 ;Rapid traverse
 
 ;Linear interpolation
@@ -84,7 +84,7 @@ Everything after a semicolon until end-of-line.
 
 Multi-line comment section.
 
-```select
+```Select GCode
 #COMMENT BEGIN
 
 Text...
@@ -94,7 +94,7 @@ Text...
 
 Observed example:
 
-```select
+```Select GCode
 #COMMENT BEGIN
 File: CNC Test Fiber KW_NO_RCU.nc
 Project: P:\Entwicklung_Projekte\Serie\CNC_Testprogramme
@@ -111,7 +111,7 @@ Author: Ruben Montoliu
 
 Displays information to the operator.
 
-```select
+```Select GCode
 #MSG SYN PLC ["Set start position to the upper left corner"]
 ```
 
@@ -123,7 +123,7 @@ General-purpose program variables.
 
 ## Parameter References
 
-```select
+```Select GCode
 P1
 
 P2
@@ -141,7 +141,7 @@ P\d+
 
 ## Parameter Assignments
 
-```select
+```Select GCode
 P1 = V.A.ACT_POS.X
 
 P2 = V.A.ACT_POS.Y
@@ -157,7 +157,7 @@ P3 = 0 - V.A.ACT_POS.X
 
 Observed examples:
 
-```select
+```Select GCode
 V.A.ACT_POS.X
 
 V.A.ACT_POS.Y
@@ -175,7 +175,7 @@ V.A.*
 
 Observed examples:
 
-```select
+```Select GCode
 V.E.PWR_VOLTAGE
 
 V.E.PULSEWIDTH
@@ -207,7 +207,7 @@ V.E.*
 
 Observed examples:
 
-```select
+```Select GCode
 V.E.SHAPE_T[0]
 
 V.E.SHAPE_A[0]
@@ -229,7 +229,7 @@ VariableName[Index]
 
 ## Simple Assignment
 
-```select
+```Select GCode
 P1 = V.A.ACT_POS.X
 
 V.E.FOCUS = 0.45
@@ -241,7 +241,7 @@ V.E.CWMODE = 0
 
 ## Expression Assignment
 
-```select
+```Select GCode
 P3 = 0 - V.A.ACT_POS.X
 
 P4 = 0 - V.A.ACT_POS.Y
@@ -253,7 +253,7 @@ P4 = 0 - V.A.ACT_POS.Y
 
 ## Rapid Movement
 
-```select
+```Select GCode
 G00 X0 Y0
 
 G00 X160 Y7 Z200 F8000
@@ -263,7 +263,7 @@ G00 X160 Y7 Z200 F8000
 
 ## Linear Interpolation
 
-```select
+```Select GCode
 G01 X100 Y50
 
 G01 X-100 Y100 F4200
@@ -273,7 +273,7 @@ G01 X-100 Y100 F4200
 
 ## Circular Interpolation
 
-```select
+```Select GCode
 G02 X0 Y0 I4 J0 F4200
 ```
 
@@ -281,7 +281,7 @@ G02 X0 Y0 I4 J0 F4200
 
 ## Plane Selection
 
-```select
+```Select GCode
 G17
 ```
 
@@ -289,7 +289,7 @@ G17
 
 ## Absolute Positioning
 
-```select
+```Select GCode
 G90
 ```
 
@@ -297,7 +297,7 @@ G90
 
 ## Incremental Positioning
 
-```select
+```Select GCode
 G91
 ```
 
@@ -305,7 +305,7 @@ G91
 
 ## Coordinate Offset
 
-```select
+```Select GCode
 G92 XP1
 
 G92 YP2
@@ -321,13 +321,13 @@ G92 Y0
 
 Enable:
 
-```select
+```Select GCode
 G261
 ```
 
 Disable:
 
-```select
+```Select GCode
 G260
 ```
 
@@ -337,7 +337,7 @@ G260
 
 Observed examples:
 
-```select
+```Select GCode
 M29
 
 M30
@@ -349,7 +349,7 @@ M30
 
 ## Linear Axes
 
-```select
+```Select GCode
 X100
 
 Y50
@@ -361,7 +361,7 @@ Z10
 
 ## Arc Centres
 
-```select
+```Select GCode
 I4
 
 J0
@@ -375,7 +375,7 @@ K2
 
 Observed from inherited syntax definition.
 
-```select
+```Select GCode
 A
 
 B
@@ -389,7 +389,7 @@ No reference usage found yet in the sample file.
 
 ## Feed Rate
 
-```select
+```Select GCode
 F4200
 
 F8000
@@ -405,7 +405,7 @@ Observed examples.
 
 ## Linear Motion
 
-```select
+```Select GCode
 G01 X100 Y50 F4200
 ```
 
@@ -419,7 +419,7 @@ Contains:
 
 ## Arc Motion
 
-```select
+```Select GCode
 G17 G02 X0 Y0 I4 J0 F4200
 ```
 
@@ -439,13 +439,13 @@ Contains:
 
 Enable laser:
 
-```select
+```Select GCode
 "LASERON"
 ```
 
 Disable laser:
 
-```select
+```Select GCode
 "LASEROFF"
 ```
 
@@ -455,19 +455,19 @@ Disable laser:
 
 Enable gas:
 
-```select
+```Select GCode
 "GASON"500
 ```
 
 Disable gas:
 
-```select
+```Select GCode
 "GASOFF"500
 ```
 
 Observed syntax:
 
-```select
+```Select GCode
 "MacroName"500
 ```
 
@@ -477,7 +477,7 @@ Macro followed by numeric parameter.
 
 ## Manual Mode
 
-```select
+```Select GCode
 "MANUAL"
 ```
 
@@ -485,7 +485,7 @@ Macro followed by numeric parameter.
 
 ## Ramp Control
 
-```select
+```Select GCode
 "RAMPON"
 
 "RAMPOFF"
@@ -497,7 +497,7 @@ Macro followed by numeric parameter.
 
 ## Laser Parameter Block
 
-```select
+```Select GCode
 "LASERPARA_BEGIN"
 
 ...
@@ -507,7 +507,7 @@ Macro followed by numeric parameter.
 
 Observed variables:
 
-```select
+```Select GCode
 V.E.PWR_VOLTAGE
 
 V.E.PULSEWIDTH
@@ -531,7 +531,7 @@ V.E.CWMODE
 
 ## Shape Definition Block
 
-```select
+```Select GCode
 "SHAPE_BEGIN"
 
 ...
@@ -541,7 +541,7 @@ V.E.CWMODE
 
 Observed variables:
 
-```select
+```Select GCode
 V.E.SHAPE_T[0]
 
 V.E.SHAPE_A[0]
@@ -551,7 +551,7 @@ V.E.SHAPE_A[0]
 
 ## Ramp Definition Block
 
-```select
+```Select GCode
 "RAMP_BEGIN"
 
 ...
@@ -561,7 +561,7 @@ V.E.SHAPE_A[0]
 
 Observed variables:
 
-```select
+```Select GCode
 
 
 # Statement Categories

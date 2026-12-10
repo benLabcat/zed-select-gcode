@@ -88,7 +88,7 @@ endfor_statement
 
 ### Before
 
-```select
+```Select GCode
 #CALL AX[A,5,0]
 ```
 
@@ -120,7 +120,7 @@ directive_arguments
 
 Supported:
 
-```select
+```Select GCode
 #MSG TEST ;Comment
 #CALL AX[A,5,0] ;Move axis
 #FLUSH ;Flush buffers
@@ -237,7 +237,7 @@ parameter ↔ variable
 
 ### Examples
 
-```select
+```Select GCode
 $IF V.E.VALUE == 0
 $IF V.E.VALUE == P1
 $IF P1 == P2
@@ -296,7 +296,7 @@ feedrate_keyword
 
 Example:
 
-```select
+```Select GCode
 #FLUSH    
 #MSG TEST
 ```
@@ -305,14 +305,14 @@ Trailing whitespace after `#FLUSH` without arguments or comments may cause the f
 
 Workarounds:
 
-```select
+```Select GCode
 #FLUSH
 #MSG TEST
 ```
 
 or
 
-```select
+```Select GCode
 #FLUSH ;Comment
 #MSG TEST
 ```
@@ -380,7 +380,7 @@ When building through the local `file://` repository workflow, Zed may incorrect
 
 Investigate support for:
 
-```select
+```Select GCode
 P1 + 1
 P1 - P2
 P1 * P2
@@ -389,7 +389,7 @@ P1 / 10
 
 Examples:
 
-```select
+```Select GCode
 $IF P1 + 1 > P2
 $WHILE P1 * P2 < 100
 ```
@@ -435,3 +435,26 @@ $WHILE (P1+3) <= P8
 
 Status:
 - [ ] Not yet implemented
+
+
+## Directive Simplification
+
+Current:
+
+directive_statement
+├── call_directive
+├── message_directive
+└── flush_directive
+
+Candidate:
+
+directive_statement
+├── directive_keyword
+├── directive_arguments
+└── line_comment (optional)
+
+Motivation:
+
+- simpler grammar
+- easier addition of new directives
+- closer alignment with project goals (file readability)

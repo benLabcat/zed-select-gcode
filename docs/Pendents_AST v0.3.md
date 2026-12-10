@@ -25,7 +25,7 @@ These changes provide the largest readability improvements for real production p
 
 ### Current
 
-```select
+```Select GCode
 $FOR P1=10,P8,P7
 ```
 
@@ -57,7 +57,7 @@ Visual separation of:
 
 Example:
 
-```select
+```Select GCode
 $FOR P1=10,P8,P7
 ```
 
@@ -81,7 +81,7 @@ P7
 
 ### Current
 
-```select
+```Select GCode
 X100
 Y50
 Z-2
@@ -116,7 +116,7 @@ The axis letter is usually more important than the numeric value during code rev
 
 Example:
 
-```select
+```Select GCode
 G01 X100 Y50 Z-2
 ```
 
@@ -132,7 +132,7 @@ becomes visually scannable.
 
 ### Current
 
-```select
+```Select GCode
 F4200
 ```
 
@@ -164,7 +164,7 @@ Consistent handling with coordinates.
 
 ### Current
 
-```select
+```Select GCode
 %L START
 
 LL START
@@ -219,7 +219,7 @@ These items improve AST quality and fix real parsing limitations.
 
 ### Current
 
-```select
+```Select GCode
 #MSG TEST ;COMMENT
 ```
 
@@ -240,7 +240,7 @@ line_comment
 
 ### Affected Constructs
 
-```select
+```Select GCode
 #MSG
 #CALL
 #FLUSH
@@ -260,7 +260,7 @@ Consistent comment highlighting.
 
 ### Current
 
-```select
+```Select GCode
 $IF V.E.VALUE == 0
 ```
 
@@ -286,7 +286,7 @@ Allows separate styling of keyword and expression.
 
 ### Current
 
-```select
+```Select GCode
 $WHILE P1 < 10
 ```
 
@@ -308,7 +308,7 @@ while_statement
 
 ### Current
 
-```select
+```Select GCode
 $GOTO [END]
 ```
 
@@ -352,7 +352,7 @@ system_variable
 
 Examples:
 
-```select
+```Select GCode
 V.E.FOCUS
 V.A.ACT_POS.X
 V.S.STATUS
@@ -372,7 +372,7 @@ Better visual grouping.
 
 ### Current
 
-```select
+```Select GCode
 #CALL AX[A,5,0]
 ```
 
@@ -410,7 +410,7 @@ Not required for v0.3.
 
 Examples:
 
-```select
+```Select GCode
 "LASERPARA_BEGIN"
 "LASERPARA_END"
 
